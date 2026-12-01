@@ -1,3 +1,4 @@
 problem1
 problem2
 *.dwarf
+.DS_Store
